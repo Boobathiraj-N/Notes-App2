@@ -1,0 +1,25 @@
+{
+  "notes": [
+    {
+      "title": "Team Meeting",
+      "content": "Discuss about current sales",
+      "color": "yellow",
+      "tags": [],
+      "archived": true,
+      "createdAt": "2026-04-17T09:02:50.382Z",
+      "updatedAt": "2026-04-17T09:02:50.382Z",
+      "id": "kDzMBd6wAlQ"
+    },
+    {
+      "title": "Scrum meeting",
+      "content": "Disscuss about yesterday",
+      "color": "#bbdefb",
+      "tags": [],
+      "archived": false,
+      "createdAt": "2026-04-17T09:11:31.403Z",
+      "updatedAt": "2026-04-17T09:11:31.403Z",
+      "id": "-UciLWvpC5U"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
